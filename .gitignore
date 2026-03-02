@@ -1,0 +1,17 @@
+# Virtual environments
+venv/
+tf_venv/
+
+# Environment variables
+.env
+
+# Vector DB / embeddings
+*.faiss
+*.pkl
+*.db
+*.sqlite3
+*.bin
+faiss_index.bin
+
+# Mac
+.DS_Store
